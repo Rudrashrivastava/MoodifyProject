@@ -1,0 +1,4 @@
+host= redis-18867.c264.ap-south-1-1.ec2.cloud.redislabs.com
+port = 18867
+
+password=gFb49Q8ffGDbfPcWZnLY27qmHp6QWg9a
